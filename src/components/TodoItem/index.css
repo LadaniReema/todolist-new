@@ -1,0 +1,35 @@
+/* Write your CSS here */
+.list-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+}
+
+.para {
+  color: #000000;
+  font-family: 'Roboto';
+  font-size: 22px;
+}
+
+.button {
+  height: 35px;
+  width: 90px;
+  border-radius: 10px;
+  border-color: #ff0b37;
+  color: #ff0b37;
+  background-color: #ffffff;
+  margin-left: 13px;
+}
+
+@media screen and (max-width: 576px) {
+  .para {
+    font-size: 15px;
+  }
+  .button {
+    height: 30px;
+    width:70px;
+    margin-left: 13px;
+  }
+}
